@@ -24,4 +24,5 @@ I was using the pre-setup Catalina docker, so I chose [this version](https://dev
 `sudo xcodebuild -license accept`
 
 `sudo xcodebuild -runFirstLaunch` (took ~10 minutes for me)
+
 `DevToolsSecurity -enable`
