@@ -1,4 +1,4 @@
-* in hindsight, it'd probably be easier to just use one of the many xcode cli installers
+\* in hindsight, it'd probably be easier to just use one of the many xcode cli installers
 A bit of a convoluted process but should allow you to download XCode without needing additional scripts and having to setup the appstore
 
 1. Go [here](https://stackoverflow.com/questions/10335747/how-to-download-xcode-dmg-or-xip-file) and select the xcode version appropriate for your version of mac
